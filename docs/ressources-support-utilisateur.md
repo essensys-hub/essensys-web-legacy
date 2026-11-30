@@ -400,7 +400,7 @@ interface BotResponse {
 
 #### Support par Email
 
-**Adresse Dédiée:** support@essensys.com
+**Adresse Dédiée:** support@essensys.fr
 **Système de Ticketing:** Intégration avec plateforme de support
 
 ```

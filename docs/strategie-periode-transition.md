@@ -484,7 +484,7 @@ $ LANGUAGE plpgsql;
 - **Escalade:** Automatique vers téléphone si nécessaire
 
 **3. Email de Support**
-- **Adresse:** migration-support@essensys.com
+- **Adresse:** support@essensys.fr
 - **SLA:** Réponse en moins de 4h
 - **Suivi:** Ticket automatique avec numéro de suivi
 - **Pièces jointes:** Captures d'écran, logs
